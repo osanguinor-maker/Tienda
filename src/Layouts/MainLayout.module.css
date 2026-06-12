@@ -1,0 +1,48 @@
+.topbar {
+  
+  width: 100%;
+  height: 48px;
+  background-color: #756caf;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding:  10px;
+
+  font-size: 14px;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.textos {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.icono {
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.texto {
+  letter-spacing: 1.5px;
+}
+
+.texto2 {
+  letter-spacing: 1.5px;
+  font-weight: 4000;
+}
+
+.layout {
+  display: flex;
+  
+}
+
+.contenido {
+  flex: 1;
+  min-height: 100vh;
+  background-color: #fafafa;
+}

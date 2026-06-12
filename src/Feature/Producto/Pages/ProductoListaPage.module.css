@@ -1,0 +1,9 @@
+.container {
+  padding: 24px 32px;
+}
+
+.titulo {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
